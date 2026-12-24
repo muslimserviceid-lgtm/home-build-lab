@@ -5,3 +5,18 @@
 /* Material & Cost Lab */
 .cost-intro{margin-bottom:14px}.cost-metrics{margin-top:16px}.cost-metrics>div{background:#f5f7f3;border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:5px}.cost-metrics small{font-size:9px;color:var(--muted)}.cost-metrics b{font-size:12px}.cost-filter{margin:14px 0}.cost-table{display:grid}.cost-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.cost-row:last-child{border-bottom:0}.cost-row>div:first-child{min-width:0}.cost-row b{font-size:11px}.cost-row small{display:block;color:var(--muted);font-size:9px;margin-top:4px}.cost-price{text-align:right;white-space:nowrap}.cost-special{margin-top:15px}.cost-special h2{font:700 15px Manrope;margin:0 0 8px}.cost-special textarea{width:100%;resize:vertical;padding:10px;border:1px solid var(--line);border-radius:8px;font:11px 'DM Sans';color:var(--ink)}
 @media(max-width:700px){.cost-row{grid-template-columns:minmax(0,1fr) auto;gap:8px}.cost-row .tool{grid-column:2;grid-row:1}.cost-price{grid-column:1;grid-row:2;text-align:left}.cost-metrics{grid-template-columns:1fr}.cost-filter .grid-3{grid-template-columns:1fr}}
+
+/* Sidebar open/close behavior */
+.sidebar-brand-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.sidebar-brand-row .brand{min-width:0;padding:0 0 30px}
+.sidebar-close{display:none;color:#eaf0eb;font-size:25px;line-height:1;padding:5px 9px;border-radius:8px}
+.sidebar-backdrop{display:none}
+@media(max-width:700px){
+  .sidebar{z-index:20}
+  .sidebar-brand-row .brand{padding-bottom:30px}
+  .sidebar-close{display:block;align-self:flex-start}
+  .sidebar-backdrop{display:block;position:fixed;inset:0;z-index:19;border:0;padding:0;background:rgba(12,20,15,.48);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s,visibility .2s}
+  .sidebar.open~.sidebar-backdrop{opacity:1;visibility:visible;pointer-events:auto}
+  body.sidebar-open{overflow:hidden}
+  .sidebar-close:focus-visible,.mobile-menu:focus-visible{outline:2px solid #d4b17e;outline-offset:3px}
+}
