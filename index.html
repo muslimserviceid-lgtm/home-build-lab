@@ -9,7 +9,7 @@
 <body>
 <div class="app-shell">
 <aside class="sidebar" id="sidebar">
-  <a class="brand" href="#"><span class="brand-mark">⌂</span><span><b>HOME BUILD</b><small>LAB STUDIO</small></span></a>
+  <div class="sidebar-brand-row"><a class="brand" href="#"><span class="brand-mark">⌂</span><span><b>HOME BUILD</b><small>LAB STUDIO</small></span></a><button class="icon-btn sidebar-close" id="sidebarClose" type="button" aria-label="Tutup menu">×</button></div>
   <div class="project-switch"><small>PROJECT AKTIF</small><b id="projectName">Rumah Impian</b><button class="icon-btn" id="renameProject" title="Ubah nama">✎</button></div>
   <nav id="mainNav">
     <button class="nav-item active" data-view="overview">◫ <span>Overview</span></button>
@@ -25,8 +25,9 @@
   </nav>
   <div class="sidebar-bottom"><span class="status-dot"></span> Autosave lokal aktif <small>Build preview · v0.1</small></div>
 </aside>
+<button class="sidebar-backdrop" id="sidebarBackdrop" type="button" aria-label="Tutup menu"></button>
 <main class="main">
-<header class="topbar"><button class="icon-btn mobile-menu" id="menuToggle">☰</button><div class="crumb">Workspace <span>/</span> <b id="crumbTitle">Overview</b></div><div class="top-actions"><span class="save-state" id="saveState">Tersimpan di perangkat</span><button class="btn btn-outline" id="importBtn">↑ Import</button><button class="btn btn-outline" id="exportBtn">↓ Export JSON</button><button class="btn btn-primary" id="newProjectBtn">＋ Proyek</button></div></header>
+<header class="topbar"><button class="icon-btn mobile-menu" id="menuToggle" type="button" aria-label="Buka menu" aria-controls="sidebar" aria-expanded="false">☰</button><div class="crumb">Workspace <span>/</span> <b id="crumbTitle">Overview</b></div><div class="top-actions"><span class="save-state" id="saveState">Tersimpan di perangkat</span><button class="btn btn-outline" id="importBtn">↑ Import</button><button class="btn btn-outline" id="exportBtn">↓ Export JSON</button><button class="btn btn-primary" id="newProjectBtn">＋ Proyek</button></div></header>
 <section class="content">
 <div class="page-heading"><div><p class="eyebrow">COMPLETE HOME DESIGN & LIVING LAB</p><h1 id="pageTitle">Bangun ruang impianmu.</h1><p id="pageDesc">Mulai dari kanvas kosong atau pilih template, lalu ubah semuanya sesuai keinginan.</p></div><div class="heading-chip">✦ Bebas berkreasi</div></div>
 <div id="viewRoot"></div>
