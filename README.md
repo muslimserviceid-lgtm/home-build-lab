@@ -33,7 +33,7 @@ The site is served from `index.html`.
 
 The site now includes an initial planning catalog covering indoor and outdoor finishes, ornaments, furniture and household equipment, daily and lump-sum labour, electrical materials and points, clean-water plumbing, wastewater/drainage, septic systems, and preliminary structural work. Catalog entries have indicative minimum/maximum ranges and units; selected entries can be added to the project RAB. The project also stores electrical voltage/system notes and separate plumbing-route notes. A CSV catalog export is available.
 
-**Price integrity:** seeded ranges are planning placeholders, not live supplier quotations or verified current Banjarmasin market prices. The interface explicitly asks users to verify vendor, brand/specification, date, delivery and installation scope. Automatic always-current pricing is not enabled; it requires a reliable supplier/API integration and scheduled refresh. Users must replace indicative values with dated local quotations before relying on a budget.
+**Price integrity:** seeded ranges are planning placeholders, not live supplier quotations or verified current Palangka Raya market prices. The interface explicitly asks users to verify vendor, brand/specification, date, delivery and installation scope. Automatic always-current pricing is not enabled; it requires a reliable supplier/API integration and scheduled refresh. Users must replace indicative values with dated local quotations before relying on a budget.
 
 ## Current limitations — important
 
