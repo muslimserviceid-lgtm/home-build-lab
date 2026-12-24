@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#18251f"><meta name="description" content="HOME BUILD LAB — rancang rumah, interior, keamanan, smart home, utilitas, dan anggaran dalam satu studio.">
+<title>HOME BUILD LAB — Complete Home Design Studio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#"><span class="brand-mark">⌂</span><span><b>HOME BUILD</b><small>LAB STUDIO</small></span></a>
+  <div class="project-switch"><small>PROJECT AKTIF</small><b id="projectName">Rumah Impian</b><button class="icon-btn" id="renameProject" title="Ubah nama">✎</button></div>
+  <nav id="mainNav">
+    <button class="nav-item active" data-view="overview">◫ <span>Overview</span></button>
+    <button class="nav-item" data-view="architecture">▦ <span>Architecture Lab</span></button>
+    <button class="nav-item" data-view="interior">▤ <span>Interior Lab</span></button>
+    <button class="nav-item" data-view="security">⌑ <span>Security Home</span></button>
+    <button class="nav-item" data-view="smart">⌘ <span>Smart Home</span></button>
+    <button class="nav-item" data-view="utility">ϟ <span>Utility & Energy</span></button>
+    <button class="nav-item" data-view="outdoor">♧ <span>Outdoor Lab</span></button>
+    <button class="nav-item" data-view="materials">▧ <span>Material Library</span></button>
+    <button class="nav-item" data-view="budget">＄ <span>Budget & RAB</span></button>
+  </nav>
+  <div class="sidebar-bottom"><span class="status-dot"></span> Autosave lokal aktif <small>Build preview · v0.1</small></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="icon-btn mobile-menu" id="menuToggle">☰</button><div class="crumb">Workspace <span>/</span> <b id="crumbTitle">Overview</b></div><div class="top-actions"><span class="save-state" id="saveState">Tersimpan di perangkat</span><button class="btn btn-outline" id="exportBtn">↓ Export JSON</button><button class="btn btn-primary" id="newProjectBtn">＋ Proyek</button></div></header>
+<section class="content">
+<div class="page-heading"><div><p class="eyebrow">COMPLETE HOME DESIGN & LIVING LAB</p><h1 id="pageTitle">Bangun ruang impianmu.</h1><p id="pageDesc">Mulai dari kanvas kosong atau pilih template, lalu ubah semuanya sesuai keinginan.</p></div><div class="heading-chip">✦ Bebas berkreasi</div></div>
+<div id="viewRoot"></div>
+</section>
+<footer>HOME BUILD LAB <span>·</span> Desain adalah milikmu. Bangun dengan perencanaan yang baik.</footer>
+</main>
+</div>
+<input type="file" id="importFile" accept="application/json" hidden>
+<script src="app.js"></script>
+</body></html>
