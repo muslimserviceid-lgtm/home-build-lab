@@ -1,21 +1,25 @@
 # HOME BUILD LAB
 
-Complete Home Design, Interior, Security, Smart Home & Construction Simulation Platform.
+Complete Home Design, Interior, Security, Smart Home & Construction Planning Studio.
 
 ## Current build
 
-A dependency-free static website for Cloudflare Pages.
+A dependency-free static website for Cloudflare Pages. The project is intentionally independent from any mobile, desktop, or operating-system application.
 
-- Responsive workspace for mobile and desktop.
-- Starter templates: blank canvas, Type 36, 45, 54 and 70.
-- Editable conceptual 2D room layout: add/remove rooms, rename, adjust position and proportions.
+- Responsive workspace for desktop and mobile browsers.
+- Starter templates: blank canvas, Type 36, 45, 54 and 70. Templates are optional starting points, never restrictions.
+- Conceptual 2D room layout: add/remove rooms, rename, adjust position and proportions.
+- Room labels estimate width, length and area from the plot dimensions.
 - Interior, home security, smart home, utilities, outdoor and material catalogs.
 - Project item list with editable quantity and estimated unit price.
-- Local browser autosave and JSON project export.
+- Browser-local autosave, JSON export and JSON import with basic schema validation.
+- Import/export works without a server account; project data stays in the current browser unless the user exports or shares it.
 
-## Cloudflare Pages
+## Run and deploy
 
-For a Git-connected Pages project, use:
+This is a static site. No Node.js installation, package manager, build command, or framework is required.
+
+For Cloudflare Pages connected to this GitHub repository:
 
 - Production branch: `main`
 - Framework preset: `None`
@@ -23,18 +27,25 @@ For a Git-connected Pages project, use:
 - Build output directory: `/`
 - Root directory: `/`
 
-No Node.js build step or package installation is required for this static starter.
+The site is served from `index.html`.
 
-## Important scope notes
+## Current limitations — important
 
-This is an early interactive planning prototype. The floor plan is conceptual and percentage-based, not a dimensionally validated CAD/BIM drawing. Budget figures are user-entered estimates. Do not use it as construction documentation or as a substitute for review by qualified structural, electrical, plumbing, fire-safety, or security professionals.
+This is an early planning prototype, not a CAD/BIM or engineering application.
+
+- The 2D plan is a percentage-based concept editor. Room dimensions shown in metres and square metres are estimates derived from plot dimensions; they are not yet verified wall-to-wall construction dimensions.
+- There are not yet wall thickness, doors/windows, snapping, dimension annotations, multi-storey structural coordination, 3D walkthrough, or engineering calculations.
+- Catalogs are planning placeholders, not a verified product/pricing database.
+- RAB totals only include items and prices entered by the user. Labour, site preparation, taxes, delivery, waste, permits, contingencies and unlisted work must be added separately.
+- Structural, electrical, plumbing, HVAC, fire-safety, accessibility and security designs must be checked by qualified local professionals and comply with applicable regulations.
 
 ## Next development milestones
 
-1. Accurate scale-based 2D editor with wall, door, window and measurement tools.
-2. 3D model and walkthrough.
-3. Room-specific interior placement and furnishing.
+1. Scale-aware 2D editor with explicit units, walls, doors, windows, snapping and measurement tools.
+2. Room-specific furniture and equipment placement.
+3. Multi-floor planning, elevation and 3D model/walkthrough.
 4. Security and smart-home device placement, zones and automation scenarios.
-5. Electrical, plumbing, HVAC and energy planning.
-6. Materials database, quantity takeoff and detailed RAB.
-7. Project import, versioning and cloud persistence.
+5. Electrical, plumbing, HVAC, ventilation, drainage and energy planning.
+6. Regional material/product database with source, date and confidence labels.
+7. Quantity takeoff and detailed RAB with labour, overhead, tax, waste and contingency breakdowns.
+8. Project version history and optional account-backed cloud sync with explicit user consent.
